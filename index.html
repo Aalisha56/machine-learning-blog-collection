@@ -1,0 +1,234 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Machine Learning Blog Collection | Aalisha</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f7f6f2;
+    color: #252d3a;
+    line-height: 1.6;
+}
+
+header {
+    background: #202c3d;
+    color: white;
+    padding: 65px 20px;
+    text-align: center;
+}
+
+header .tag {
+    color: #d8bd91;
+    letter-spacing: 3px;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+header h1 {
+    font-size: clamp(30px, 5vw, 46px);
+    margin: 15px 0;
+}
+
+header p {
+    color: #d5dce5;
+    max-width: 650px;
+    margin: auto;
+    font-size: 16px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 55px auto;
+    padding: 0 22px;
+}
+
+.intro {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.intro h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.intro p {
+    color: #6c7480;
+}
+
+.blog-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 22px;
+}
+
+.blog-card {
+    background: white;
+    padding: 25px;
+    border: 1px solid #e8e5de;
+    border-radius: 12px;
+    transition: 0.25s ease;
+}
+
+.blog-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(30, 40, 55, 0.09);
+    border-color: #b99a6b;
+}
+
+.number {
+    color: #a8895b;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.blog-card h3 {
+    font-size: 19px;
+    margin: 12px 0;
+    line-height: 1.4;
+}
+
+.blog-card p {
+    color: #737b85;
+    font-size: 14px;
+    min-height: 65px;
+}
+
+.blog-card a {
+    display: inline-block;
+    margin-top: 17px;
+    color: #344c69;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.blog-card a:hover {
+    color: #a17b42;
+}
+
+footer {
+    background: #202c3d;
+    color: #d5dce5;
+    text-align: center;
+    padding: 27px 15px;
+    margin-top: 65px;
+    font-size: 13px;
+}
+
+footer strong {
+    color: white;
+}
+
+@media (max-width: 600px) {
+    header {
+        padding: 48px 18px;
+    }
+
+    .container {
+        margin: 35px auto;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="tag">Machine Learning Project</div>
+    <h1>Machine Learning Blog Collection</h1>
+    <p>
+        Exploring eight important Machine Learning algorithms,
+        their concepts, working principles, applications and examples.
+    </p>
+</header>
+
+<main class="container">
+
+    <section class="intro">
+        <h2>Explore the Blogs</h2>
+        <p>
+            Select an algorithm below to explore its detailed blog.
+        </p>
+    </section>
+
+    <section class="blog-grid">
+
+        <article class="blog-card">
+            <span class="number">BLOG 01</span>
+            <h3>Linear Regression</h3>
+            <p>Understand how linear regression models relationships between variables and predicts continuous values.</p>
+            <a href="https://linear-regression-blog-ml.netlify.app/" target="_blank">Read Blog →</a>
+        </article>
+
+        <article class="blog-card">
+            <span class="number">BLOG 02</span>
+            <h3>Logistic Regression</h3>
+            <p>Explore a classification algorithm used to predict outcomes and estimate probabilities.</p>
+            <a href="https://logistic-regression-ml-blog.netlify.app/" target="_blank">Read Blog →</a>
+        </article>
+
+        <article class="blog-card">
+            <span class="number">BLOG 03</span>
+            <h3>Decision Tree</h3>
+            <p>Learn how decision trees use rules and branches to make predictions and decisions.</p>
+            <a href="https://decision-tree-blog-aalisha.netlify.app/" target="_blank">Read Blog →</a>
+        </article>
+
+        <article class="blog-card">
+            <span class="number">BLOG 04</span>
+            <h3>K-Means Clustering</h3>
+            <p>Discover how K-Means groups similar data points into clusters using their characteristics.</p>
+            <a href="https://kmeans-clustering-blog.netlify.app/" target="_blank">Read Blog →</a>
+        </article>
+
+        <article class="blog-card">
+            <span class="number">BLOG 05</span>
+            <h3>K-Nearest Neighbors (KNN)</h3>
+            <p>Understand how KNN uses nearby data points to classify or predict new observations.</p>
+            <a href="https://k-nearest-neighbors-blog.netlify.app/" target="_blank">Read Blog →</a>
+        </article>
+
+        <article class="blog-card">
+            <span class="number">BLOG 06</span>
+            <h3>Hierarchical Clustering</h3>
+            <p>Explore how hierarchical clustering builds groups of data through a tree-like structure.</p>
+            <a href="https://hierarchical-clusterin-blog.netlify.app/" target="_blank">Read Blog →</a>
+        </article>
+
+        <article class="blog-card">
+            <span class="number">BLOG 07</span>
+            <h3>Association Rule Learning</h3>
+            <p>Learn how association rules identify relationships and patterns between items in datasets.</p>
+            <a href="https://association-rule-learning-blog.netlify.app/" target="_blank">Read Blog →</a>
+        </article>
+
+        <article class="blog-card">
+            <span class="number">BLOG 08</span>
+            <h3>Principal Component Analysis (PCA)</h3>
+            <p>Discover how PCA reduces data dimensions while retaining important information.</p>
+            <a href="https://principal-component-analysis.netlify.app/" target="_blank">Read Blog →</a>
+        </article>
+
+    </section>
+</main>
+
+<footer>
+    <p>Created by <strong>Aalisha Yusuf Shaikh</strong></p>
+    <p>Machine Learning Blog Collection | 2026</p>
+</footer>
+
+</body>
+</html>
